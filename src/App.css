@@ -1,0 +1,100 @@
+#root {
+  min-height: 100vh;
+}
+
+.launchpad-page {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px;
+  background:
+    linear-gradient(130deg, rgba(255, 0, 68, 0.24), transparent 36%),
+    linear-gradient(320deg, rgba(255, 0, 68, 0.2), transparent 40%),
+    #090b10;
+  overflow: hidden;
+}
+
+.launchpad-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 36px 36px;
+  opacity: 0.32;
+  pointer-events: none;
+}
+
+.launchpad-page::after {
+  content: "";
+  position: absolute;
+  width: 120%;
+  height: 2px;
+  top: 24%;
+  left: -10%;
+  transform: rotate(-23deg);
+  background: linear-gradient(90deg, transparent, #ff2d55, transparent);
+  box-shadow: 0 0 20px rgba(255, 45, 85, 0.75);
+  pointer-events: none;
+}
+
+.launchpad-card {
+  position: relative;
+  z-index: 1;
+  width: min(760px, 100%);
+  padding: 64px 24px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 20px;
+  background: rgba(5, 8, 15, 0.78);
+  backdrop-filter: blur(5px);
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.5),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+
+.launchpad-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  padding: 6px 12px;
+  border: 1px solid rgba(255, 45, 85, 0.75);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #ff5f80;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.launchpad-chip::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ff2d55;
+  box-shadow: 0 0 10px #ff2d55;
+}
+
+.launchpad-card h1 {
+  margin: 0;
+  font-size: clamp(2.75rem, 7vw, 5rem);
+  line-height: 1;
+  color: #f5f7fa;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.launchpad-card p {
+  margin-top: 16px;
+  margin-bottom: 0;
+  font-size: clamp(1rem, 2.2vw, 1.35rem);
+  color: #ff375f;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
